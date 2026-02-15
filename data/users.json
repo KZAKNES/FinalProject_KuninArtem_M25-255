@@ -1,0 +1,20 @@
+{
+  "artem": {
+    "user_id": 1,
+    "hashed_password": "21150e8e5b520633ff254dc9dcf6211c0cf421033bed78234c6349bf050e66de",
+    "salt": "d9272e79fa5cdaad9db6011e99dbb47c",
+    "registration_date": "2026-02-15T13:47:08.901934"
+  },
+  "alice": {
+    "user_id": 2,
+    "hashed_password": "e9324a53ba42680c7191fbf84a56f93b6f93295fa2da8eb3b55099cf36cdca74",
+    "salt": "e2a34d5592123b9bbe1db68fa9c69efb",
+    "registration_date": "2026-02-15T15:43:06.002319"
+  },
+  "alexa": {
+    "user_id": 3,
+    "hashed_password": "6efb8225b5567ee5379857c213a5551287d0b50044cf0d011c6baf1ffd220f1e",
+    "salt": "407aaf84d9c0f2c86ab727d5b0b695c5",
+    "registration_date": "2026-02-15T16:02:07.454860"
+  }
+}

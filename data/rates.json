@@ -1,0 +1,33 @@
+{
+  "pairs": {
+    "BTC_USD": {
+      "rate": 69425,
+      "updated_at": "2026-02-15T13:03:08.095661Z",
+      "source": "CoinGecko"
+    },
+    "ETH_USD": {
+      "rate": 2018.73,
+      "updated_at": "2026-02-15T13:03:08.095661Z",
+      "source": "CoinGecko"
+    },
+    "SOL_USD": {
+      "rate": 87.89,
+      "updated_at": "2026-02-15T13:03:08.095661Z",
+      "source": "CoinGecko"
+    }
+  },
+  "last_refresh": "2026-02-15T16:03:50.133026",
+  "USD_USD": {
+    "rate": 1.0,
+    "updated_at": "2026-02-15T16:03:50.086456"
+  },
+  "source": "LocalCache",
+  "BTC_USD": {
+    "rate": 69425,
+    "updated_at": "2026-02-15T16:03:50.110746"
+  },
+  "EUR_USD": {
+    "rate": 1.18,
+    "updated_at": "2026-02-15T16:03:50.133006"
+  }
+}
