@@ -1,0 +1,83 @@
+2026-02-15 13:46:35,468 - valutetrade_hub.parser_service.updater - INFO - Starting rates update...
+2026-02-15 13:46:35,468 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko...
+2026-02-15 13:46:35,958 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko... OK (3 rates)
+2026-02-15 13:46:35,958 - valutetrade_hub.parser_service.updater - INFO - Fetching from exchangerate...
+2026-02-15 13:46:36,253 - valutetrade_hub.parser_service.updater - ERROR - Failed to fetch from exchangerate: Unexpected error when requesting ExchangeRate-API: ExchangeRate-API access forbidden. Check your API permissions.
+2026-02-15 13:46:36,270 - valutetrade_hub.parser_service.updater - WARNING - Update completed with 1 errors. Check logs for details.
+2026-02-15 13:47:08,894 - valutetrade_hub.logging_config - INFO - User None: Starting user_registration
+2026-02-15 13:47:08,901 - valutetrade_hub.logging_config - WARNING - Failed to load users from file
+2026-02-15 13:47:08,914 - valutetrade_hub.logging_config - INFO - User None: Completed user_registration in 0.02s
+2026-02-15 13:47:32,190 - valutetrade_hub.logging_config - INFO - User None: Starting user_login
+2026-02-15 13:47:32,196 - valutetrade_hub.logging_config - INFO - User None: Completed user_login in 0.01s
+2026-02-15 13:50:38,269 - valutetrade_hub.parser_service.updater - INFO - Starting rates update...
+2026-02-15 13:50:38,270 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko...
+2026-02-15 13:50:38,798 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko... OK (3 rates)
+2026-02-15 13:50:38,799 - valutetrade_hub.parser_service.updater - INFO - Fetching from exchangerate...
+2026-02-15 13:50:39,079 - valutetrade_hub.parser_service.updater - ERROR - Failed to fetch from exchangerate: Unexpected error when requesting ExchangeRate-API: ExchangeRate-API access forbidden. Check your API permissions.
+2026-02-15 13:50:39,092 - valutetrade_hub.parser_service.updater - WARNING - Update completed with 1 errors. Check logs for details.
+2026-02-15 15:41:11,275 - valutetrade_hub.parser_service.updater - INFO - Starting rates update...
+2026-02-15 15:41:11,276 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko...
+2026-02-15 15:41:11,808 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko... OK (3 rates)
+2026-02-15 15:41:11,809 - valutetrade_hub.parser_service.updater - INFO - Fetching from exchangerate...
+2026-02-15 15:41:12,141 - valutetrade_hub.parser_service.updater - ERROR - Failed to fetch from exchangerate: Unexpected error when requesting ExchangeRate-API: ExchangeRate-API access forbidden. Check your API permissions.
+2026-02-15 15:41:12,155 - valutetrade_hub.parser_service.updater - WARNING - Update completed with 1 errors. Check logs for details.
+2026-02-15 15:43:05,994 - valutetrade_hub.logging_config - INFO - User None: Starting user_registration
+2026-02-15 15:43:06,015 - valutetrade_hub.logging_config - INFO - User None: Completed user_registration in 0.02s
+2026-02-15 15:44:03,427 - valutetrade_hub.logging_config - INFO - User None: Starting user_login
+2026-02-15 15:44:03,435 - valutetrade_hub.logging_config - INFO - User None: Completed user_login in 0.01s
+2026-02-15 15:44:47,883 - valutetrade_hub.logging_config - INFO - User 2: Starting get_portfolio_info
+2026-02-15 15:44:47,951 - valutetrade_hub.logging_config - INFO - User 2: Completed get_portfolio_info in 0.07s
+2026-02-15 15:45:02,195 - valutetrade_hub.logging_config - INFO - User 2: Starting buy_currency
+2026-02-15 15:45:02,214 - valutetrade_hub.logging_config - INFO - User 2: Completed buy_currency in 0.02s
+2026-02-15 15:46:58,225 - valutetrade_hub.parser_service.updater - INFO - Starting rates update...
+2026-02-15 15:46:58,226 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko...
+2026-02-15 15:46:58,748 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko... OK (3 rates)
+2026-02-15 15:46:58,749 - valutetrade_hub.parser_service.updater - INFO - Fetching from exchangerate...
+2026-02-15 15:46:59,222 - valutetrade_hub.parser_service.updater - ERROR - Failed to fetch from exchangerate: Unexpected error when requesting ExchangeRate-API: ExchangeRate-API access forbidden. Check your API permissions.
+2026-02-15 15:46:59,248 - valutetrade_hub.parser_service.updater - WARNING - Update completed with 1 errors. Check logs for details.
+2026-02-15 15:55:42,675 - valutetrade_hub.logging_config - INFO - User 2: Starting buy_currency
+2026-02-15 15:55:42,703 - valutetrade_hub.logging_config - INFO - User 2: Completed buy_currency in 0.03s
+2026-02-15 15:55:57,284 - valutetrade_hub.logging_config - INFO - User 2: Starting sell_currency
+2026-02-15 15:55:57,288 - valutetrade_hub.logging_config - INFO - User 2: Completed sell_currency in 0.00s
+2026-02-15 15:56:54,248 - valutetrade_hub.logging_config - INFO - User 2: Starting buy_currency
+2026-02-15 15:56:54,268 - valutetrade_hub.logging_config - INFO - User 2: Completed buy_currency in 0.02s
+2026-02-15 16:00:23,016 - valutetrade_hub.parser_service.updater - INFO - Starting rates update...
+2026-02-15 16:00:23,018 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko...
+2026-02-15 16:00:23,354 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko... OK (3 rates)
+2026-02-15 16:00:23,355 - valutetrade_hub.parser_service.updater - INFO - Fetching from exchangerate...
+2026-02-15 16:00:23,753 - valutetrade_hub.parser_service.updater - ERROR - Failed to fetch from exchangerate: Unexpected error when requesting ExchangeRate-API: ExchangeRate-API access forbidden. Check your API permissions.
+2026-02-15 16:00:23,766 - valutetrade_hub.parser_service.updater - WARNING - Update completed with 1 errors. Check logs for details.
+2026-02-15 16:00:33,839 - valutetrade_hub.logging_config - INFO - User None: Starting user_registration
+2026-02-15 16:00:33,846 - valutetrade_hub.logging_config - INFO - User None: Completed user_registration in 0.01s
+2026-02-15 16:02:01,010 - valutetrade_hub.parser_service.updater - INFO - Starting rates update...
+2026-02-15 16:02:01,011 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko...
+2026-02-15 16:02:01,558 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko... OK (3 rates)
+2026-02-15 16:02:01,558 - valutetrade_hub.parser_service.updater - INFO - Fetching from exchangerate...
+2026-02-15 16:02:02,063 - valutetrade_hub.parser_service.updater - ERROR - Failed to fetch from exchangerate: Unexpected error when requesting ExchangeRate-API: ExchangeRate-API access forbidden. Check your API permissions.
+2026-02-15 16:02:02,078 - valutetrade_hub.parser_service.updater - WARNING - Update completed with 1 errors. Check logs for details.
+2026-02-15 16:02:07,446 - valutetrade_hub.logging_config - INFO - User None: Starting user_registration
+2026-02-15 16:02:07,473 - valutetrade_hub.logging_config - INFO - User None: Completed user_registration in 0.03s
+2026-02-15 16:02:15,136 - valutetrade_hub.logging_config - INFO - User None: Starting user_login
+2026-02-15 16:02:15,143 - valutetrade_hub.logging_config - INFO - User None: Completed user_login in 0.01s
+2026-02-15 16:02:50,115 - valutetrade_hub.logging_config - INFO - User 3: Starting buy_currency
+2026-02-15 16:02:50,129 - valutetrade_hub.logging_config - INFO - User 3: Completed buy_currency in 0.01s
+2026-02-15 16:02:56,623 - valutetrade_hub.logging_config - INFO - User 3: Starting buy_currency
+2026-02-15 16:02:56,648 - valutetrade_hub.logging_config - INFO - User 3: Completed buy_currency in 0.02s
+2026-02-15 16:03:07,261 - valutetrade_hub.parser_service.updater - INFO - Starting rates update...
+2026-02-15 16:03:07,262 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko...
+2026-02-15 16:03:07,747 - valutetrade_hub.parser_service.updater - INFO - Fetching from coingecko... OK (3 rates)
+2026-02-15 16:03:07,748 - valutetrade_hub.parser_service.updater - INFO - Fetching from exchangerate...
+2026-02-15 16:03:08,094 - valutetrade_hub.parser_service.updater - ERROR - Failed to fetch from exchangerate: Unexpected error when requesting ExchangeRate-API: ExchangeRate-API access forbidden. Check your API permissions.
+2026-02-15 16:03:08,109 - valutetrade_hub.parser_service.updater - WARNING - Update completed with 1 errors. Check logs for details.
+2026-02-15 16:03:24,168 - valutetrade_hub.logging_config - INFO - User 3: Starting get_portfolio_info
+2026-02-15 16:03:24,242 - valutetrade_hub.logging_config - INFO - User 3: Completed get_portfolio_info in 0.07s
+2026-02-15 16:03:35,392 - valutetrade_hub.logging_config - INFO - User 3: Starting sell_currency
+2026-02-15 16:03:35,429 - valutetrade_hub.logging_config - INFO - User 3: Completed sell_currency in 0.04s
+2026-02-15 16:03:44,412 - valutetrade_hub.logging_config - INFO - User None: Starting get_exchange_rate
+2026-02-15 16:03:44,419 - valutetrade_hub.logging_config - INFO - User None: Completed get_exchange_rate in 0.01s
+2026-02-15 16:03:50,075 - valutetrade_hub.logging_config - INFO - User 3: Starting get_portfolio_info
+2026-02-15 16:03:50,136 - valutetrade_hub.logging_config - INFO - User 3: Completed get_portfolio_info in 0.06s
+2026-02-15 16:03:54,247 - valutetrade_hub.parser_service.scheduler - INFO - Scheduled rates updates every 30 minutes
+2026-02-15 16:03:54,248 - valutetrade_hub.parser_service.scheduler - INFO - Scheduler started
+2026-02-15 16:04:00,900 - valutetrade_hub.parser_service.scheduler - INFO - Scheduler stop requested
+2026-02-15 16:04:01,537 - valutetrade_hub.parser_service.scheduler - INFO - Scheduler finished

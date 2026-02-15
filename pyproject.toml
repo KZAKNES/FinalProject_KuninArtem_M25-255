@@ -1,0 +1,25 @@
+[project]
+name = "finalproject-KuninArtem-m25-555"
+version = "0.1.0"
+description = "Валютный кошелек для управления портфелем фиатных и криптовалют"
+authors = [
+    {name = "KZAKNES",email = "ghost.gamer675@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests (>=2.32.5,<3.0.0)",
+    "schedule (>=1.2.2,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [
+    { include = "valutetrade_hub" }
+]
+ 
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+valutetrade = "valutetrade_hub.cli.interface:main"
