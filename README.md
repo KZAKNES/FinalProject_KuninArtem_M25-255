@@ -18,21 +18,6 @@ make install
 poetry run python main.py
 ```
 
-Или используйте прямые точки входа для каждой команды:
-
-```bash
-poetry run register --username alice --password 1234
-poetry run login --username alice --password 1234
-poetry run show-portfolio
-poetry run buy --currency BTC --amount 0.05
-poetry run sell --currency BTC --amount 0.01
-poetry run get-rate --from USD --to BTC
-poetry run update-rates
-poetry run show-rates --top 5
-poetry run start-scheduler --interval 30
-```
-
-
 ## Команды
 
 - `register` - регистрация нового пользователя
@@ -58,5 +43,6 @@ poetry run start-scheduler --interval 30
 Для работы с ExchangeRate-API требуется API ключ, который можно получить на https://www.exchangerate-api.com/
 
 ## Asciinema
+
 
 https://asciinema.org/a/hoscAs4qhF2jPwu7
